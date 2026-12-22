@@ -11,7 +11,7 @@ A study timer and session planner built with **React**, **Vite**, and the **Web 
 
 ## Run Locally
 ```bash
-git clone [https://github.com/shruti836/FocusFlow.git](https://github.com/shruti836/FocusFlow.git)
+git clone [https://github.com/shruti836/FocusFlow.git
 cd FocusFlow
 npm install
 npm run dev
