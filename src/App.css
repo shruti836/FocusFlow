@@ -728,3 +728,36 @@
     grid-template-columns: 1fr;
   }
 }
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+header,
+.topbar,
+.header-row,
+.theme-switcher,
+.mode-tabs,
+.preset-row,
+.audio-controls,
+.binaural-options,
+.track-list {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+button,
+input,
+select {
+  max-width: 100%;
+}
